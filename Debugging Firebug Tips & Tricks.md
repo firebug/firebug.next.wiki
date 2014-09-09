@@ -11,4 +11,9 @@ Here is an example of a log that print a message into the Tracing Console:
     const { Trace, TraceError } = require("../core/trace.js").get(module.id);
     Trace.sysout("Hello from Firebug source code!");
 
-Depeding on what's your path
+
+## DOM Inspector
+[DOM Inspector](https://addons.mozilla.org/en-US/firefox/addon/dom-inspector-6622/) is Firefox extension that helps developers to inspect user interface markup. You might want to use it together with [Element Inspector](https://addons.mozilla.org/en-US/firefox/addon/element-inspector/) that allows to Shift-RightClick any element to open it in DOM Inspector quickly. 
+
+## Browser Toolbox
+In order to inspect the UI you can also use Browser toolbox: `Tools -> Web Developer -> Browser Toolbox`. This built-in Firefox feature allows complex inspection of the UI. It's a little slower to launch, but provides more detailed info. 
