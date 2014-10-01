@@ -18,7 +18,7 @@ Here is an example of a log that print a message into the Tracing Console:
 ## Browser Toolbox
 In order to inspect the UI you can also use Browser toolbox: `Tools -> Web Developer -> Browser Toolbox`. This built-in Firefox feature allows complex inspection of the UI. It's a little slower to launch, but provides more detailed info. 
 
-Set the following pref to ´false´ to avoid the prompt for connection every time the browser toolbox is opened.
+Set the following pref to `false` to avoid the prompt for connection every time the browser toolbox is opened.
 
 `devtools.debugger.prompt-connection`
 
