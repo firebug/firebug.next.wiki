@@ -8,3 +8,10 @@ The first thing you want to do before implementing a new test is setup the test 
 3. Make sure you have npm & jpm installed. Read [instructions](https://github.com/firebug/firebug.next#hacking-on-firebugnext).
 4. Install Firebug's dependencies by running `npm install` in the source directory (created in step 1).
 5. Run tests using `jpm test-b nightly -v` in the source directory.
+
+## Travis
+Firebug [repository](https://github.com/firebug/firebug.next) is integrated with [Travis](https://travis-ci.org/firebug/firebug.next). You can see the build status [here](https://github.com/firebug/firebug.next#firebugnext-).
+
+## Addon-httpd
+Firebug uses [addon-httpd](https://github.com/erikvold/addon-httpd) module (see `devDependency` in package.json) as HTTP server for tests (see [MDN](https://developer.mozilla.org/en-US/docs/Httpd.js/HTTP_server_for_unit_tests)).
+
