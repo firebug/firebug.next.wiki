@@ -15,3 +15,6 @@ Firebug [repository](https://github.com/firebug/firebug.next) is integrated with
 ## Addon-httpd
 Firebug uses [addon-httpd](https://github.com/erikvold/addon-httpd) module (see `devDependency` in package.json) as HTTP server for tests (see [MDN](https://developer.mozilla.org/en-US/docs/Httpd.js/HTTP_server_for_unit_tests)).
 
+## Test API
+
+TODO
