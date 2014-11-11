@@ -15,10 +15,11 @@ Firebug [repository](https://github.com/firebug/firebug.next) is integrated with
 ## Addon-httpd
 Firebug uses [addon-httpd](https://github.com/erikvold/addon-httpd) module (see `devDependency` in package.json) as HTTP server for tests (see [MDN](https://developer.mozilla.org/en-US/docs/Httpd.js/HTTP_server_for_unit_tests)).
 
-## Tips & Tricks
+## JPM Tips & Tricks
 
 * In order to run only specific tests use `--filter=FILENAME[:TESTNAME]`. This only run tests whose filenames match FILENAME and optionally match TESTNAME, both regexps. For example: if you specify `--filter data`, then jpm will only run tests in those modules whose name contain the string "data".
 
+* Use `--do-not-quit` to avoid closing the browser window after test finishes. This is especially useful when you want to check the browser console for errors (and you need time).
 
 ## Test API
 
