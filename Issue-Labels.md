@@ -5,7 +5,7 @@ Read this page to learn about available issue labels in Firebug issue tracker.
 TODO: finish all descriptions
 
 | Label                   | Description                                                             |
-| ----------------------- |:----------------------------------------------------------------------- |
+|:-----------------------:|:----------------------------------------------------------------------- |
 | `box model`             | Related to the Box Model side panel in the Inspector panel.             |
 | `bug`                   | Represents a bug.                                                       |
 | `call stack`            | Related to the Call Stack side panel in the Debugger panel.             |
