@@ -2,6 +2,8 @@ Read this page to learn about available issue labels in Firebug issue tracker.
 
 ## Labels
 
+TODO: finish all descriptions
+
 | Label                   | Description                                                             |
 | ----------------------- |:----------------------------------------------------------------------- |
 | `renders`               |                                                                         |
