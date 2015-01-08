@@ -6,27 +6,28 @@ TODO: finish all descriptions
 
 | Label                   | Description                                                             |
 |:-----------------------:|:----------------------------------------------------------------------- |
+| `refactoring`           | Making our code base better                                             |
 | `box model`             | Related to the Box Model side panel in the Inspector panel.             |
 | `bug`                   | Represents a bug.                                                       |
 | `call stack`            | Related to the Call Stack side panel in the Debugger panel.             |
 | `command editor`        | An issue related to the Command Editor (aka multiline command line)     |
-| `computed`              |                                                                         |
-| `console`               |                                                                         |
-| `cookies`               |                                                                         |
+| `computed`              | Related to the Computed side panel within the Inspector main panel      |
+| `console`               | Related to the Console panel                                            |
+| `cookies`               | Related to browser cookies                                              |
 | `css sources`           |                                                                         |
-| `debugger`              |                                                                         |
+| `debugger`              | Related to the Debugger panel                                           |
 | `debugger sources`      |                                                                         |
-| `dom`                   |                                                                         |
-| `dom-side`              |                                                                         |
+| `dom`                   | Related to the DOM panel                                                |
+| `dom-side`              | Related to the DOM side panel                                           |
 | `duplicate`             |                                                                         |
 | `enhancement`           | Represents an enhancements                                              |
 | `events`                |                                                                         |
 | `fixed`                 | The associated issue report has been fixed.                             |
-| `fonts`                 |                                                                         |
+| `fonts`                 | Related to the Fonts side panel within the Inspector panel              |
 | `good first bug`        | Good bug for new contributors.                                          |
 | `headers`               |                                                                         |
 | `help wanted`           |                                                                         |
-| `inspector`             |                                                                         |
+| `inspector`             | Related to the Inspector panel                                          |
 | `invalid`               |                                                                         |
 | `linux`                 |                                                                         |
 | `@media rules`          |                                                                         |
