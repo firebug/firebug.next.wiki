@@ -11,6 +11,8 @@ Here is an example of a log that print a message into the Tracing Console:
     const { Trace, TraceError } = require("../core/trace.js").get(module.id);
     Trace.sysout("Hello from Firebug source code!");
 
+If you want to make logs in the tracing console more visible append `!!!` at the begging of the log message. The log will be automatically highlighted. 
+
 ## Automate Startup Sequence
 Hacking on Firebug often include a lot of browser restarts and repeated manual actions like opening a page and the toolbox. These actions can be automated in `lib/debug/startup` module.
 
