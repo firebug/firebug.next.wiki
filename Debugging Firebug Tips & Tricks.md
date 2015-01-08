@@ -11,6 +11,10 @@ Here is an example of a log that print a message into the Tracing Console:
     const { Trace, TraceError } = require("../core/trace.js").get(module.id);
     Trace.sysout("Hello from Firebug source code!");
 
+## Automate Startup Sequence
+Hacking on Firebug often include a lot of browser restarts and repeated manual actions like opening a page and the toolbox. These actions can be automated in `lib/debug/startup` module.
+
+Set `extensions.firebug@software.joehewitt.com.debugStartup` preference to true if you want to have the toolbox opened (+ a test page) by default after Firefox starts. 
 
 ## DOM Inspector
 [DOM Inspector](https://addons.mozilla.org/en-US/firefox/addon/dom-inspector-6622/) is Firefox extension that helps developers to inspect user interface markup. You might want to use it together with [Element Inspector](https://addons.mozilla.org/en-US/firefox/addon/element-inspector/) that allows to Shift-RightClick any element to open it in DOM Inspector quickly. 
