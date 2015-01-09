@@ -1,0 +1,1 @@
+TODO: instructions about devenv setup + code style + code base structure explained
