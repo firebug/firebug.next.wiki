@@ -6,6 +6,7 @@ TODO: finish all descriptions
 
 | Label                   | Description                                                             |
 |:-----------------------:|:----------------------------------------------------------------------- |
+| `documentation`         | Making our documentation better                                         |
 | `refactoring`           | Making our code base better                                             |
 | `box model`             | Related to the Box Model side panel in the Inspector panel.             |
 | `bug`                   | Represents a bug.                                                       |
