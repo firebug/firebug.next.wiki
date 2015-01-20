@@ -6,6 +6,7 @@ TODO: finish all descriptions
 
 | Label                   | Description                                                             |
 |:-----------------------:|:----------------------------------------------------------------------- |
+| `e10s`                  | An issue related to multiprocess browser (e10s)                        |
 | `documentation`         | Making our documentation better                                         |
 | `refactoring`           | Making our code base better                                             |
 | `box model`             | Related to the Box Model side panel in the Inspector panel.             |
