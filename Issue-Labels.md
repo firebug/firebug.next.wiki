@@ -24,6 +24,7 @@ TODO: finish all descriptions
 | `duplicate`             |                                                                         |
 | `enhancement`           | Represents an enhancements                                              |
 | `events`                |                                                                         |
+| `firequery`             | Relating to fireQuery features and bugs                                 |
 | `fixed`                 | The associated issue report has been fixed.                             |
 | `fonts`                 | Related to the Fonts side panel within the Inspector panel              |
 | `good first bug`        | Good bug for new contributors.                                          |
@@ -39,6 +40,7 @@ TODO: finish all descriptions
 | `params`                |                                                                         |
 | `performance`           |                                                                         |
 | `platform`              |                                                                         |
+| `plugin support`        | To be used when adding historical 3rd party plugins                     |
 | `preview`               |                                                                         |
 | `question`              |                                                                         |
 | `resolved`              |                                                                         |
