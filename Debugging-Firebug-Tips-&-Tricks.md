@@ -1,7 +1,7 @@
 See some tips and tricks that are useful when hacking on Firebug.
  
 ## Start Hacking
-The first thing you want to usually do is cloning Firebug source code repository onto your local machine and run it. For this first step see detailed [instructions](https://github.com/firebug/firebug.next#hacking-on-firebugnext).
+The first thing you want to usually do is cloning Firebug source code repository onto your local machine and run it. For this first step see detailed [instructions](https://github.com/firebug/firebug.next#hacking-on-firebugnext). Note that you need to run Firebug.next with [Firefox Nightly](https://nightly.mozilla.org/) at the moment.
 
 ## Tracing Console
 It's hard to debug a debugger and one thing that might help you a lot is our [Tracing Console](https://github.com/firebug/tracing-console) (also Firefox extension, [download xpi](http://getfirebug.com/releases/fbtrace/3.0/)). It displays various runtime logs coming from Firebug and allows to see what's happening under the hood.
