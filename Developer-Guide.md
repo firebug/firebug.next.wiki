@@ -1,7 +1,7 @@
 ##After Picking an Issue:
 First create a new branch as follows(x relates to the issue number eg 123):
 
-    git checkout -b issue-123
+    git checkout -b issue123
  
 Make the changes to the various files and save. Add the files you would like to commit.
 
