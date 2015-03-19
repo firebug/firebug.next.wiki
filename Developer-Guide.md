@@ -102,11 +102,11 @@ Then you can index your change:
 git add /path/to/file-to-add.js
 ````
 
-Tip : use the `-p` option to index your changes chunks by chunks.
+Tip : use the `-p` of `git add` option to index your changes chunks by chunks.
 
 Then commit (replace XXXX by the number of your commit):
 ````shell
-git commit -m " #XXXX: SOME COMMIT MESSAGE HERE"
+git commit -m "#XXXX: SOME COMMIT MESSAGE HERE"
 ````
 
 If you have access to the Firebug Working Group account, you should be able to commit directly your branch:
