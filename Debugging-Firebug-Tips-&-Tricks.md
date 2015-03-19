@@ -22,7 +22,10 @@ Set `extensions.firebug@software.joehewitt.com.debugStartup` preference to true 
 [DOM Inspector](https://addons.mozilla.org/en-US/firefox/addon/dom-inspector-6622/) is Firefox extension that helps developers to inspect user interface markup. You might want to use it together with [Element Inspector](https://addons.mozilla.org/en-US/firefox/addon/element-inspector/) that allows to Shift-RightClick any element to open it in DOM Inspector quickly. 
 
 ## Browser Toolbox
-In order to inspect the UI you can also use Browser toolbox: `Tools -> Web Developer -> Browser Toolbox`. This built-in Firefox feature allows complex inspection of the UI. It's a little slower to launch, but provides more detailed info. 
+
+The Browser Toolbox is a built-in debugger which allows to debug the Chrome code (i.e. the UI of Firefox, not Google Chrome). An option has to be toggled to be able to open it, as explained [here](https://developer.mozilla.org/en-US/docs/Tools/Browser_Toolbox).
+
+To open it, press the Alt key and select`Tools -> Web Developer -> Browser Toolbox` (or use the `Alt-twe` shortcut). This built-in Firefox feature allows complex inspection of the UI. It's a little slower to launch, but provides more detailed info. 
 
 Set the following pref to `false` to avoid the prompt for connection every time the browser toolbox is opened.
 
