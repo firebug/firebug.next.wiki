@@ -32,4 +32,4 @@ Set the following pref to `false` to avoid the prompt for connection every time 
 `devtools.debugger.prompt-connection`
 
 ## Browser Content Toolbox
-If you want to debug JavaScript running within a child process (see 10s) use Browser Content Toolbox: `Tools -> Web Developer -> Browser Toolbox`.
+If you want to debug JavaScript running within a child process (see e10s) use Browser Content Toolbox: `Tools -> Web Developer -> Browser Toolbox`.
