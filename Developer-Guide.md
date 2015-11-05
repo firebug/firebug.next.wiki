@@ -28,7 +28,12 @@ git clone git@github.com:firebug/firebug.next.git
 
 The project will be copied in `./firebug.next`.
 
+### Install dependencies
+Run this command in the `firebug.next` folder to install all dependencies
 
+````shell
+npm install
+````
 
 ### Install JPM
 
